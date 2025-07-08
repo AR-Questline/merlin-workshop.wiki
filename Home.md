@@ -8,5 +8,5 @@ Due to licensing issues we cannot provide you with all the assets used in the ga
 Before baking the mod you should fill in the appropriete fields of the [Mod Info](Mod-Info) asset.
 
 We prepared few tutorials for you:
-* [Drake Material (static geometry)](https://github.com/AR-Questline/merlin-workshop/wiki/Drake-Material)
-* [Item Stats](https://github.com/AR-Questline/merlin-workshop/wiki/Item-Stats)
+* [Drake Material (static geometry)](Drake-Material)
+* [Item Stats](Item-Stats)
