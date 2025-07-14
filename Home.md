@@ -7,7 +7,7 @@ Due to licensing issues we cannot provide you with all the assets used in the ga
 
 Before baking the mod you should fill in the appropriete fields of the [Mod Info](Mod-Info) asset. 
 
-While baking the mod, it builds its files in correct dictionary from where the game can recognize it. You can read more about it in [Mod Files](Mod-Files).
+While baking the mod, it builds its files in correct directory from where the game can recognize it. You can read more about it in [Mod Files](Mod-Files).
 
 We prepared few tutorials for you:
 * [Drake Material (static geometry)](Drake-Material)
