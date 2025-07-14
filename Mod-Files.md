@@ -7,4 +7,4 @@ Each mod has the same structure.
 
 To share your mod, you need to only share its directory. Users must put it in their AppData directories.
 
-While building the mod, it builds to its directory in AppData.
+While building the mod using `TG/Modding/Build`, it builds to its directory in AppData.
